@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f8;
+}
+
+
+.banner {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 18px;
+  color: #222;
+}
+
+
+.card {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card-title {
+  font-size: 15px;
+  color: #222;
+}
+
+.card-text {
+  font-size: 13px;
+  color: #666;
+}
+
+
+.score-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.score {
+  background: #0b3c68;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
